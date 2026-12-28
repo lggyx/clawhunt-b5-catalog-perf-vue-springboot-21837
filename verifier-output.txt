@@ -1,0 +1,51 @@
+=== 验收对象: reference-solution ===
+PASS  A1 种子数据: seed.json 可解析且含非空 categories/products/reviews
+PASS  A2 种子数据: 30 个商品、5 个分类，id 唯一且符合 P-xxxx
+PASS  A3 种子数据: 商品分类均有效且 5 个分类都有商品
+PASS  A4 种子数据: 评价引用有效商品、score 1–5 整数、每商品至少 2 条
+PASS  A5 种子数据: 商品 rating 等于其评价平均分（1 位小数，容差 0.05）
+PASS  A6 种子数据: 价格为正且最多两位小数，库存非负整数，tags 非空
+PASS  A7 种子数据: 商品 createdAt 为合法 ISO 且互不重复，评价时间不早于商品
+PASS  A8 种子数据: 品牌均属虚构品牌集合且至少 6 个，商品名不重复
+PASS  B1 pom.xml: 存在且为 Spring Boot 3.x 工程结构
+PASS  B2 pom.xml: 依赖含 web/data-jpa/cache/caffeine/validation/h2
+PASS  B3 CatalogApplication: @SpringBootApplication + @EnableCaching
+PASS  B4 application.yml: open-in-view=false、ddl-auto=none、sql.init.mode=always、H2 数据源
+PASS  C1 性能预算: application.yml 的 app.performance 8 项键值精确匹配
+PASS  C2 PerformanceProperties: @ConfigurationProperties 绑定 app.performance 且含 8 个字段
+PASS  C3 分页预算落地: ProductQuery 使用 PerformanceProperties 的默认值与上限
+PASS  C4 README: 含「性能预算」表与全部预算数字
+PASS  C5 前端 performance.js: 5 个性能常量值正确
+PASS  D1 CacheNames: 定义 productDetail/productSearch/productStats 三个缓存名
+PASS  D2 CacheConfig: CaffeineCacheManager + TTL + 最大容量 + recordStats
+PASS  D3 缓存: 详情 @Cacheable 使用 productDetail 且 key 由 CacheKeys.detail 生成
+PASS  D4 缓存: 搜索 @Cacheable 使用 productSearch 且 key 由 CacheKeys.search(#query) 生成
+PASS  D5 缓存: 统计 @Cacheable 使用 productStats 且 key 由 CacheKeys.stats 生成
+PASS  D6 缓存失效: 更新方法 @Caching/@CacheEvict 对三个缓存 allEntries 失效
+PASS  D7 CacheKeys.search: 覆盖 q/category/minPrice/maxPrice/page/pageSize/sort 七个维度
+PASS  D8 缓存观测: /api/cache/stats 基于 Caffeine CacheStats 暴露命中率
+PASS  E1 ProductRepository: JpaRepository + 数据库分页 search（@Query + countQuery）
+PASS  E2 搜索 SQL: 参数化过滤 q/category/minPrice/maxPrice 且无字符串拼接
+PASS  E3 批量查询替代 N+1: tags 批量加载 + 评价 IN/GROUP BY 聚合被服务按页调用
+PASS  E4 消除全表扫描与逐条查询: ProductService 无 findAll()、无 findByProductId( / countByProductId(
+PASS  E5 分页与稳定排序: PageRequest.of + createdAt desc + id desc 兜底
+PASS  E6 参数校验: ProductQuery.parse 校验 page/pageSize/category/sort/price 并抛 INVALID_PARAMS
+PASS  E7 schema.sql: 复合索引 idx_products_category_created_id 与价格/评价索引
+PASS  E8 实体索引与懒加载: @Table(indexes=...) + 分类 FetchType.LAZY
+PASS  E9 ReviewRepository: 详情 Top5 与批量聚合查询
+PASS  F1 api.js: 支持 AbortSignal 透传并解析 {error:{code,message}}
+PASS  F2 useDebouncedRef.js: 300ms 防抖 + clearTimeout + onScopeDispose 清理
+PASS  F3 useVirtualList.js: overscan 计算可视窗口 + rAF 合并 scroll
+PASS  F4 usePageCache.js: Map LRU 淘汰（PAGE_CACHE_LIMIT）并导出 invalidateAll
+PASS  F5 LazyImage.vue: IntersectionObserver + rootMargin 200px，未进入视口不设置 src
+PASS  F6 App.vue: 集成防抖/虚拟滚动/分页缓存/ProductCard 并绑定滚动容器
+PASS  F7 首屏请求预算: onMounted 仅 Promise.all([loadPage(1), loadStats()]) 两个请求
+PASS  F8 请求取消: 新请求前 abort 旧 AbortController 并忽略 AbortError
+PASS  F9 分页缓存: 加载页先查 pageCache，刷新调用 invalidateAll
+PASS  G1 反规避: 目标目录不含 TODO(21837) 及 BYPASS/HARDCODED 标记
+PASS  G2 README: 写明离线自检命令与真实启动步骤
+PASS  G3 前端工程: package.json(vue3+vite)、vite.config.js 代理、index.html、main.js、ProductCard
+PASS  G4 统一错误体: @RestControllerAdvice 返回 {error:{code,message}} 并覆盖 404/422/500
+PASS  G5 后端交付完整: 约定的 Java 文件全部存在且非空
+
+=== 结果（reference-solution）：48 passed, 0 failed ===

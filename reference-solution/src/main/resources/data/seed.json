@@ -1,0 +1,988 @@
+{
+  "categories": [
+    {
+      "id": "digital",
+      "name": "数码电子"
+    },
+    {
+      "id": "home",
+      "name": "家居日用"
+    },
+    {
+      "id": "outdoor",
+      "name": "户外运动"
+    },
+    {
+      "id": "beauty",
+      "name": "美妆个护"
+    },
+    {
+      "id": "food",
+      "name": "食品饮料"
+    }
+  ],
+  "products": [
+    {
+      "id": "P-1001",
+      "name": "青柠降噪蓝牙耳机 Pro",
+      "category": "digital",
+      "brand": "Lumo",
+      "price": 399,
+      "stock": 86,
+      "description": "双麦克风主动降噪，单次续航 8 小时，支持快充与多设备切换。",
+      "image": "/images/products/placeholder.svg",
+      "tags": [
+        "蓝牙",
+        "降噪",
+        "耳机"
+      ],
+      "rating": 4.5,
+      "sales": 1280,
+      "createdAt": "2026-12-18T10:00:00"
+    },
+    {
+      "id": "P-1002",
+      "name": "青柠 27 英寸 2K 显示器",
+      "category": "digital",
+      "brand": "Aster",
+      "price": 1099,
+      "stock": 42,
+      "description": "27 英寸 2K IPS 面板，75Hz 刷新率，支持低蓝光与 Type-C 反向供电。",
+      "image": "/images/products/placeholder.svg",
+      "tags": [
+        "显示器",
+        "办公",
+        "2K"
+      ],
+      "rating": 5,
+      "sales": 860,
+      "createdAt": "2026-12-16T09:30:00"
+    },
+    {
+      "id": "P-1003",
+      "name": "青柠机械键盘 87 键",
+      "category": "digital",
+      "brand": "Kumo",
+      "price": 329,
+      "stock": 120,
+      "description": "87 键紧凑布局，热插拔轴体，PBT 双色键帽，支持有线与蓝牙双模。",
+      "image": "/images/products/placeholder.svg",
+      "tags": [
+        "键盘",
+        "机械",
+        "办公"
+      ],
+      "rating": 4,
+      "sales": 1540,
+      "createdAt": "2026-12-14T15:20:00"
+    },
+    {
+      "id": "P-1004",
+      "name": "便携蓝牙音箱 Mini",
+      "category": "digital",
+      "brand": "Lumo",
+      "price": 159,
+      "stock": 210,
+      "description": "掌心大小，IPX6 防水，12 小时续航，支持双音箱串联立体声。",
+      "image": "/images/products/placeholder.svg",
+      "tags": [
+        "音箱",
+        "蓝牙",
+        "便携"
+      ],
+      "rating": 4.5,
+      "sales": 2300,
+      "createdAt": "2026-12-11T11:00:00"
+    },
+    {
+      "id": "P-1005",
+      "name": "65W 氮化镓充电器",
+      "category": "digital",
+      "brand": "Pico",
+      "price": 89,
+      "stock": 340,
+      "description": "双 Type-C 加 USB-A 三口输出，折叠插脚，兼容主流笔记本与手机快充。",
+      "image": "/images/products/placeholder.svg",
+      "tags": [
+        "充电器",
+        "快充",
+        "便携"
+      ],
+      "rating": 3.5,
+      "sales": 3120,
+      "createdAt": "2026-12-08T08:45:00"
+    },
+    {
+      "id": "P-1006",
+      "name": "智能手环 5 代",
+      "category": "digital",
+      "brand": "Vela",
+      "price": 249,
+      "stock": 150,
+      "description": "1.47 英寸彩屏，支持心率、血氧与睡眠监测，50 米防水。",
+      "image": "/images/products/placeholder.svg",
+      "tags": [
+        "手环",
+        "运动",
+        "健康"
+      ],
+      "rating": 4.5,
+      "sales": 1760,
+      "createdAt": "2026-12-05T14:10:00"
+    },
+    {
+      "id": "P-1007",
+      "name": "无线静音鼠标",
+      "category": "digital",
+      "brand": "Pico",
+      "price": 69,
+      "stock": 420,
+      "description": "静音微动，2.4G 与蓝牙双连接，人体工学曲线，续航 12 个月。",
+      "image": "/images/products/placeholder.svg",
+      "tags": [
+        "鼠标",
+        "无线",
+        "办公"
+      ],
+      "rating": 5,
+      "sales": 4050,
+      "createdAt": "2026-11-29T16:30:00"
+    },
+    {
+      "id": "P-1008",
+      "name": "4K 高清摄像头",
+      "category": "digital",
+      "brand": "Aster",
+      "price": 559,
+      "stock": 64,
+      "description": "4K 30fps 画质，自动对焦与降噪麦克风，支持直播与视频会议。",
+      "image": "/images/products/placeholder.svg",
+      "tags": [
+        "摄像头",
+        "直播",
+        "4K"
+      ],
+      "rating": 4,
+      "sales": 520,
+      "createdAt": "2026-11-22T10:15:00"
+    },
+    {
+      "id": "P-1009",
+      "name": "香薰加湿器 3L",
+      "category": "home",
+      "brand": "Hana",
+      "price": 139,
+      "stock": 180,
+      "description": "3L 大容量，细腻雾化，支持定时与夜灯模式，运行噪音低于 28 分贝。",
+      "image": "/images/products/placeholder.svg",
+      "tags": [
+        "加湿器",
+        "香薰",
+        "家居"
+      ],
+      "rating": 4.5,
+      "sales": 1420,
+      "createdAt": "2026-12-19T09:00:00"
+    },
+    {
+      "id": "P-1010",
+      "name": "记忆棉护颈枕",
+      "category": "home",
+      "brand": "Nori",
+      "price": 119,
+      "stock": 260,
+      "description": "慢回弹记忆棉，波浪形护颈设计，可拆洗针织外套。",
+      "image": "/images/products/placeholder.svg",
+      "tags": [
+        "枕头",
+        "记忆棉",
+        "睡眠"
+      ],
+      "rating": 3.5,
+      "sales": 1980,
+      "createdAt": "2026-12-17T13:40:00"
+    },
+    {
+      "id": "P-1011",
+      "name": "北欧风落地灯",
+      "category": "home",
+      "brand": "Terra",
+      "price": 459,
+      "stock": 55,
+      "description": "原木灯杆配亚麻灯罩，三档调光，适合客厅与阅读角。",
+      "image": "/images/products/placeholder.svg",
+      "tags": [
+        "落地灯",
+        "照明",
+        "北欧"
+      ],
+      "rating": 4.5,
+      "sales": 640,
+      "createdAt": "2026-12-12T17:00:00"
+    },
+    {
+      "id": "P-1012",
+      "name": "折叠收纳箱 60L",
+      "category": "home",
+      "brand": "Nori",
+      "price": 59.9,
+      "stock": 500,
+      "description": "60L 大容量，侧开门设计，不用时可折叠收纳，承重 30kg。",
+      "image": "/images/products/placeholder.svg",
+      "tags": [
+        "收纳",
+        "折叠",
+        "家居"
+      ],
+      "rating": 5,
+      "sales": 2760,
+      "createdAt": "2026-12-09T12:20:00"
+    },
+    {
+      "id": "P-1013",
+      "name": "智能恒温电水壶",
+      "category": "home",
+      "brand": "Hana",
+      "price": 199,
+      "stock": 130,
+      "description": "1.5L 容量，四档恒温，食品级 304 不锈钢内胆，防干烧保护。",
+      "image": "/images/products/placeholder.svg",
+      "tags": [
+        "电水壶",
+        "恒温",
+        "厨房"
+      ],
+      "rating": 4,
+      "sales": 1130,
+      "createdAt": "2026-12-03T10:50:00"
+    },
+    {
+      "id": "P-1014",
+      "name": "全棉四件套 1.8m",
+      "category": "home",
+      "brand": "Hana",
+      "price": 329,
+      "stock": 90,
+      "description": "60 支长绒棉，亲肤透气，简约纯色，适配 1.8 米床。",
+      "image": "/images/products/placeholder.svg",
+      "tags": [
+        "床品",
+        "全棉",
+        "卧室"
+      ],
+      "rating": 4.5,
+      "sales": 870,
+      "createdAt": "2026-11-26T15:00:00"
+    },
+    {
+      "id": "P-1015",
+      "name": "桌面收纳置物架",
+      "category": "home",
+      "brand": "Terra",
+      "price": 79,
+      "stock": 310,
+      "description": "三层竹制置物架，免安装折叠设计，适合书桌与梳妆台。",
+      "image": "/images/products/placeholder.svg",
+      "tags": [
+        "置物架",
+        "桌面",
+        "收纳"
+      ],
+      "rating": 3.5,
+      "sales": 1620,
+      "createdAt": "2026-11-18T09:20:00"
+    },
+    {
+      "id": "P-1016",
+      "name": "轻量折叠露营椅",
+      "category": "outdoor",
+      "brand": "Terra",
+      "price": 189,
+      "stock": 140,
+      "description": "航空铝合金支架，承重 120kg，收纳后仅 38cm，附带收纳袋。",
+      "image": "/images/products/placeholder.svg",
+      "tags": [
+        "露营",
+        "折叠椅",
+        "户外"
+      ],
+      "rating": 4.5,
+      "sales": 1080,
+      "createdAt": "2026-12-15T11:30:00"
+    },
+    {
+      "id": "P-1017",
+      "name": "防风双人帐篷",
+      "category": "outdoor",
+      "brand": "Terra",
+      "price": 699,
+      "stock": 36,
+      "description": "双人双层帐篷，铝合金杆，防雨系数 3000mm，三分钟快速搭建。",
+      "image": "/images/products/placeholder.svg",
+      "tags": [
+        "帐篷",
+        "露营",
+        "防风"
+      ],
+      "rating": 5,
+      "sales": 410,
+      "createdAt": "2026-12-10T08:00:00"
+    },
+    {
+      "id": "P-1018",
+      "name": "保温运动水壶 750ml",
+      "category": "outdoor",
+      "brand": "Vela",
+      "price": 99,
+      "stock": 280,
+      "description": "316 不锈钢内胆，24 小时保温，一键开盖，防漏锁扣。",
+      "image": "/images/products/placeholder.svg",
+      "tags": [
+        "水壶",
+        "保温",
+        "运动"
+      ],
+      "rating": 4,
+      "sales": 2240,
+      "createdAt": "2026-12-06T14:45:00"
+    },
+    {
+      "id": "P-1019",
+      "name": "碳纤维登山杖（一对）",
+      "category": "outdoor",
+      "brand": "Kumo",
+      "price": 259,
+      "stock": 72,
+      "description": "碳纤维杖身，三节可调，外锁快扣，单支重量 210g。",
+      "image": "/images/products/placeholder.svg",
+      "tags": [
+        "登山杖",
+        "徒步",
+        "碳纤维"
+      ],
+      "rating": 4.5,
+      "sales": 530,
+      "createdAt": "2026-11-28T10:10:00"
+    },
+    {
+      "id": "P-1020",
+      "name": "户外速干防晒衣",
+      "category": "outdoor",
+      "brand": "Vela",
+      "price": 149,
+      "stock": 200,
+      "description": "UPF50+ 防晒面料，透气速干，可收纳进胸袋，男女同款。",
+      "image": "/images/products/placeholder.svg",
+      "tags": [
+        "防晒衣",
+        "速干",
+        "户外"
+      ],
+      "rating": 3.5,
+      "sales": 1310,
+      "createdAt": "2026-11-20T16:00:00"
+    },
+    {
+      "id": "P-1021",
+      "name": "氨基酸温和洁面乳",
+      "category": "beauty",
+      "brand": "Hana",
+      "price": 79,
+      "stock": 360,
+      "description": "氨基酸表活配方，温和清洁不紧绷，适合敏感肌日常使用。",
+      "image": "/images/products/placeholder.svg",
+      "tags": [
+        "洁面",
+        "氨基酸",
+        "温和"
+      ],
+      "rating": 4.5,
+      "sales": 2890,
+      "createdAt": "2026-12-13T09:40:00"
+    },
+    {
+      "id": "P-1022",
+      "name": "玻尿酸补水面膜（10 片）",
+      "category": "beauty",
+      "brand": "Nori",
+      "price": 89,
+      "stock": 300,
+      "description": "三重玻尿酸精华，轻薄天丝膜布，敷后清爽不黏腻。",
+      "image": "/images/products/placeholder.svg",
+      "tags": [
+        "面膜",
+        "补水",
+        "玻尿酸"
+      ],
+      "rating": 5,
+      "sales": 3410,
+      "createdAt": "2026-12-07T13:10:00"
+    },
+    {
+      "id": "P-1023",
+      "name": "轻透防晒乳 SPF50+",
+      "category": "beauty",
+      "brand": "Aster",
+      "price": 129,
+      "stock": 240,
+      "description": "SPF50+ PA++++，清爽成膜快，不泛白，适合通勤与户外。",
+      "image": "/images/products/placeholder.svg",
+      "tags": [
+        "防晒",
+        "轻薄",
+        "护肤"
+      ],
+      "rating": 4,
+      "sales": 2070,
+      "createdAt": "2026-12-01T10:30:00"
+    },
+    {
+      "id": "P-1024",
+      "name": "修护润唇膏",
+      "category": "beauty",
+      "brand": "Hana",
+      "price": 39.9,
+      "stock": 520,
+      "description": "植物油脂配方，淡化唇纹，旋转膏体，随身携带。",
+      "image": "/images/products/placeholder.svg",
+      "tags": [
+        "润唇膏",
+        "修护",
+        "便携"
+      ],
+      "rating": 4.5,
+      "sales": 4320,
+      "createdAt": "2026-11-24T15:50:00"
+    },
+    {
+      "id": "P-1025",
+      "name": "香氛身体乳 300ml",
+      "category": "beauty",
+      "brand": "Nori",
+      "price": 109,
+      "stock": 190,
+      "description": "乳木果油与神经酰胺配方，持久保湿，淡雅白茶香。",
+      "image": "/images/products/placeholder.svg",
+      "tags": [
+        "身体乳",
+        "香氛",
+        "保湿"
+      ],
+      "rating": 3.5,
+      "sales": 1250,
+      "createdAt": "2026-11-15T11:15:00"
+    },
+    {
+      "id": "P-1026",
+      "name": "冷萃挂耳咖啡（20 包）",
+      "category": "food",
+      "brand": "Pico",
+      "price": 68,
+      "stock": 450,
+      "description": "中浅烘焙阿拉比卡豆，独立氮气保鲜，冷热皆可冲泡。",
+      "image": "/images/products/placeholder.svg",
+      "tags": [
+        "咖啡",
+        "挂耳",
+        "冷萃"
+      ],
+      "rating": 4.5,
+      "sales": 3680,
+      "createdAt": "2026-12-20T08:30:00"
+    },
+    {
+      "id": "P-1027",
+      "name": "每日坚果礼盒 30 袋",
+      "category": "food",
+      "brand": "Nori",
+      "price": 109,
+      "stock": 230,
+      "description": "六种坚果果干科学配比，每日一袋，独立小包装。",
+      "image": "/images/products/placeholder.svg",
+      "tags": [
+        "坚果",
+        "礼盒",
+        "零食"
+      ],
+      "rating": 5,
+      "sales": 1960,
+      "createdAt": "2026-12-04T10:00:00"
+    },
+    {
+      "id": "P-1028",
+      "name": "冻干柠檬片 200g",
+      "category": "food",
+      "brand": "Hana",
+      "price": 45.9,
+      "stock": 400,
+      "description": "鲜果冻干锁鲜，无添加蔗糖，冷泡热泡皆宜。",
+      "image": "/images/products/placeholder.svg",
+      "tags": [
+        "柠檬片",
+        "冻干",
+        "茶饮"
+      ],
+      "rating": 4,
+      "sales": 2540,
+      "createdAt": "2026-11-30T14:20:00"
+    },
+    {
+      "id": "P-1029",
+      "name": "低脂燕麦脆 500g",
+      "category": "food",
+      "brand": "Vela",
+      "price": 55,
+      "stock": 330,
+      "description": "烘焙燕麦脆，添加奇亚籽与蔓越莓干，搭配牛奶酸奶食用。",
+      "image": "/images/products/placeholder.svg",
+      "tags": [
+        "燕麦",
+        "低脂",
+        "早餐"
+      ],
+      "rating": 4.5,
+      "sales": 1830,
+      "createdAt": "2026-11-21T09:05:00"
+    },
+    {
+      "id": "P-1030",
+      "name": "高山乌龙茶礼罐",
+      "category": "food",
+      "brand": "Terra",
+      "price": 128,
+      "stock": 160,
+      "description": "高山乌龙原叶，清香回甘，铁罐礼盒装，适合自饮与送礼。",
+      "image": "/images/products/placeholder.svg",
+      "tags": [
+        "乌龙茶",
+        "茶叶",
+        "礼盒"
+      ],
+      "rating": 3.5,
+      "sales": 940,
+      "createdAt": "2026-11-12T16:40:00"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "R-2001",
+      "productId": "P-1001",
+      "score": 5,
+      "content": "做工不错，和描述一致，符合预期。",
+      "createdAt": "2026-12-21T02:00:00"
+    },
+    {
+      "id": "R-2002",
+      "productId": "P-1001",
+      "score": 4,
+      "content": "性价比高，物流很快，包装完好。",
+      "createdAt": "2026-12-26T02:00:00"
+    },
+    {
+      "id": "R-2003",
+      "productId": "P-1002",
+      "score": 5,
+      "content": "性价比高，物流很快，包装完好。",
+      "createdAt": "2026-12-19T01:30:00"
+    },
+    {
+      "id": "R-2004",
+      "productId": "P-1002",
+      "score": 5,
+      "content": "用了几天，体验稳定，值得推荐。",
+      "createdAt": "2026-12-24T01:30:00"
+    },
+    {
+      "id": "R-2005",
+      "productId": "P-1003",
+      "score": 4,
+      "content": "用了几天，体验稳定，值得推荐。",
+      "createdAt": "2026-12-17T07:20:00"
+    },
+    {
+      "id": "R-2006",
+      "productId": "P-1003",
+      "score": 4,
+      "content": "颜色和质感都不错，家里人很喜欢。",
+      "createdAt": "2026-12-22T07:20:00"
+    },
+    {
+      "id": "R-2007",
+      "productId": "P-1004",
+      "score": 5,
+      "content": "颜色和质感都不错，家里人很喜欢。",
+      "createdAt": "2026-12-14T03:00:00"
+    },
+    {
+      "id": "R-2008",
+      "productId": "P-1004",
+      "score": 4,
+      "content": "第二次回购了，日常用着很顺手。",
+      "createdAt": "2026-12-19T03:00:00"
+    },
+    {
+      "id": "R-2009",
+      "productId": "P-1005",
+      "score": 4,
+      "content": "第二次回购了，日常用着很顺手。",
+      "createdAt": "2026-12-11T00:45:00"
+    },
+    {
+      "id": "R-2010",
+      "productId": "P-1005",
+      "score": 3,
+      "content": "做工不错，和描述一致，符合预期。",
+      "createdAt": "2026-12-16T00:45:00"
+    },
+    {
+      "id": "R-2011",
+      "productId": "P-1006",
+      "score": 5,
+      "content": "做工不错，和描述一致，符合预期。",
+      "createdAt": "2026-12-08T06:10:00"
+    },
+    {
+      "id": "R-2012",
+      "productId": "P-1006",
+      "score": 4,
+      "content": "性价比高，物流很快，包装完好。",
+      "createdAt": "2026-12-13T06:10:00"
+    },
+    {
+      "id": "R-2013",
+      "productId": "P-1007",
+      "score": 5,
+      "content": "性价比高，物流很快，包装完好。",
+      "createdAt": "2026-12-02T08:30:00"
+    },
+    {
+      "id": "R-2014",
+      "productId": "P-1007",
+      "score": 5,
+      "content": "用了几天，体验稳定，值得推荐。",
+      "createdAt": "2026-12-07T08:30:00"
+    },
+    {
+      "id": "R-2015",
+      "productId": "P-1008",
+      "score": 4,
+      "content": "用了几天，体验稳定，值得推荐。",
+      "createdAt": "2026-11-25T02:15:00"
+    },
+    {
+      "id": "R-2016",
+      "productId": "P-1008",
+      "score": 4,
+      "content": "颜色和质感都不错，家里人很喜欢。",
+      "createdAt": "2026-11-30T02:15:00"
+    },
+    {
+      "id": "R-2017",
+      "productId": "P-1009",
+      "score": 5,
+      "content": "颜色和质感都不错，家里人很喜欢。",
+      "createdAt": "2026-12-22T01:00:00"
+    },
+    {
+      "id": "R-2018",
+      "productId": "P-1009",
+      "score": 4,
+      "content": "第二次回购了，日常用着很顺手。",
+      "createdAt": "2026-12-27T01:00:00"
+    },
+    {
+      "id": "R-2019",
+      "productId": "P-1010",
+      "score": 4,
+      "content": "第二次回购了，日常用着很顺手。",
+      "createdAt": "2026-12-20T05:40:00"
+    },
+    {
+      "id": "R-2020",
+      "productId": "P-1010",
+      "score": 3,
+      "content": "做工不错，和描述一致，符合预期。",
+      "createdAt": "2026-12-25T05:40:00"
+    },
+    {
+      "id": "R-2021",
+      "productId": "P-1011",
+      "score": 5,
+      "content": "做工不错，和描述一致，符合预期。",
+      "createdAt": "2026-12-15T09:00:00"
+    },
+    {
+      "id": "R-2022",
+      "productId": "P-1011",
+      "score": 4,
+      "content": "性价比高，物流很快，包装完好。",
+      "createdAt": "2026-12-20T09:00:00"
+    },
+    {
+      "id": "R-2023",
+      "productId": "P-1012",
+      "score": 5,
+      "content": "性价比高，物流很快，包装完好。",
+      "createdAt": "2026-12-12T04:20:00"
+    },
+    {
+      "id": "R-2024",
+      "productId": "P-1012",
+      "score": 5,
+      "content": "用了几天，体验稳定，值得推荐。",
+      "createdAt": "2026-12-17T04:20:00"
+    },
+    {
+      "id": "R-2025",
+      "productId": "P-1013",
+      "score": 4,
+      "content": "用了几天，体验稳定，值得推荐。",
+      "createdAt": "2026-12-06T02:50:00"
+    },
+    {
+      "id": "R-2026",
+      "productId": "P-1013",
+      "score": 4,
+      "content": "颜色和质感都不错，家里人很喜欢。",
+      "createdAt": "2026-12-11T02:50:00"
+    },
+    {
+      "id": "R-2027",
+      "productId": "P-1014",
+      "score": 5,
+      "content": "颜色和质感都不错，家里人很喜欢。",
+      "createdAt": "2026-11-29T07:00:00"
+    },
+    {
+      "id": "R-2028",
+      "productId": "P-1014",
+      "score": 4,
+      "content": "第二次回购了，日常用着很顺手。",
+      "createdAt": "2026-12-04T07:00:00"
+    },
+    {
+      "id": "R-2029",
+      "productId": "P-1015",
+      "score": 4,
+      "content": "第二次回购了，日常用着很顺手。",
+      "createdAt": "2026-11-21T01:20:00"
+    },
+    {
+      "id": "R-2030",
+      "productId": "P-1015",
+      "score": 3,
+      "content": "做工不错，和描述一致，符合预期。",
+      "createdAt": "2026-11-26T01:20:00"
+    },
+    {
+      "id": "R-2031",
+      "productId": "P-1016",
+      "score": 5,
+      "content": "做工不错，和描述一致，符合预期。",
+      "createdAt": "2026-12-18T03:30:00"
+    },
+    {
+      "id": "R-2032",
+      "productId": "P-1016",
+      "score": 4,
+      "content": "性价比高，物流很快，包装完好。",
+      "createdAt": "2026-12-23T03:30:00"
+    },
+    {
+      "id": "R-2033",
+      "productId": "P-1017",
+      "score": 5,
+      "content": "性价比高，物流很快，包装完好。",
+      "createdAt": "2026-12-13T00:00:00"
+    },
+    {
+      "id": "R-2034",
+      "productId": "P-1017",
+      "score": 5,
+      "content": "用了几天，体验稳定，值得推荐。",
+      "createdAt": "2026-12-18T00:00:00"
+    },
+    {
+      "id": "R-2035",
+      "productId": "P-1018",
+      "score": 4,
+      "content": "用了几天，体验稳定，值得推荐。",
+      "createdAt": "2026-12-09T06:45:00"
+    },
+    {
+      "id": "R-2036",
+      "productId": "P-1018",
+      "score": 4,
+      "content": "颜色和质感都不错，家里人很喜欢。",
+      "createdAt": "2026-12-14T06:45:00"
+    },
+    {
+      "id": "R-2037",
+      "productId": "P-1019",
+      "score": 5,
+      "content": "颜色和质感都不错，家里人很喜欢。",
+      "createdAt": "2026-12-01T02:10:00"
+    },
+    {
+      "id": "R-2038",
+      "productId": "P-1019",
+      "score": 4,
+      "content": "第二次回购了，日常用着很顺手。",
+      "createdAt": "2026-12-06T02:10:00"
+    },
+    {
+      "id": "R-2039",
+      "productId": "P-1020",
+      "score": 4,
+      "content": "第二次回购了，日常用着很顺手。",
+      "createdAt": "2026-11-23T08:00:00"
+    },
+    {
+      "id": "R-2040",
+      "productId": "P-1020",
+      "score": 3,
+      "content": "做工不错，和描述一致，符合预期。",
+      "createdAt": "2026-11-28T08:00:00"
+    },
+    {
+      "id": "R-2041",
+      "productId": "P-1021",
+      "score": 5,
+      "content": "做工不错，和描述一致，符合预期。",
+      "createdAt": "2026-12-16T01:40:00"
+    },
+    {
+      "id": "R-2042",
+      "productId": "P-1021",
+      "score": 4,
+      "content": "性价比高，物流很快，包装完好。",
+      "createdAt": "2026-12-21T01:40:00"
+    },
+    {
+      "id": "R-2043",
+      "productId": "P-1022",
+      "score": 5,
+      "content": "性价比高，物流很快，包装完好。",
+      "createdAt": "2026-12-10T05:10:00"
+    },
+    {
+      "id": "R-2044",
+      "productId": "P-1022",
+      "score": 5,
+      "content": "用了几天，体验稳定，值得推荐。",
+      "createdAt": "2026-12-15T05:10:00"
+    },
+    {
+      "id": "R-2045",
+      "productId": "P-1023",
+      "score": 4,
+      "content": "用了几天，体验稳定，值得推荐。",
+      "createdAt": "2026-12-04T02:30:00"
+    },
+    {
+      "id": "R-2046",
+      "productId": "P-1023",
+      "score": 4,
+      "content": "颜色和质感都不错，家里人很喜欢。",
+      "createdAt": "2026-12-09T02:30:00"
+    },
+    {
+      "id": "R-2047",
+      "productId": "P-1024",
+      "score": 5,
+      "content": "颜色和质感都不错，家里人很喜欢。",
+      "createdAt": "2026-11-27T07:50:00"
+    },
+    {
+      "id": "R-2048",
+      "productId": "P-1024",
+      "score": 4,
+      "content": "第二次回购了，日常用着很顺手。",
+      "createdAt": "2026-12-02T07:50:00"
+    },
+    {
+      "id": "R-2049",
+      "productId": "P-1025",
+      "score": 4,
+      "content": "第二次回购了，日常用着很顺手。",
+      "createdAt": "2026-11-18T03:15:00"
+    },
+    {
+      "id": "R-2050",
+      "productId": "P-1025",
+      "score": 3,
+      "content": "做工不错，和描述一致，符合预期。",
+      "createdAt": "2026-11-23T03:15:00"
+    },
+    {
+      "id": "R-2051",
+      "productId": "P-1026",
+      "score": 5,
+      "content": "做工不错，和描述一致，符合预期。",
+      "createdAt": "2026-12-23T00:30:00"
+    },
+    {
+      "id": "R-2052",
+      "productId": "P-1026",
+      "score": 4,
+      "content": "性价比高，物流很快，包装完好。",
+      "createdAt": "2026-12-28T00:30:00"
+    },
+    {
+      "id": "R-2053",
+      "productId": "P-1027",
+      "score": 5,
+      "content": "性价比高，物流很快，包装完好。",
+      "createdAt": "2026-12-07T02:00:00"
+    },
+    {
+      "id": "R-2054",
+      "productId": "P-1027",
+      "score": 5,
+      "content": "用了几天，体验稳定，值得推荐。",
+      "createdAt": "2026-12-12T02:00:00"
+    },
+    {
+      "id": "R-2055",
+      "productId": "P-1028",
+      "score": 4,
+      "content": "用了几天，体验稳定，值得推荐。",
+      "createdAt": "2026-12-03T06:20:00"
+    },
+    {
+      "id": "R-2056",
+      "productId": "P-1028",
+      "score": 4,
+      "content": "颜色和质感都不错，家里人很喜欢。",
+      "createdAt": "2026-12-08T06:20:00"
+    },
+    {
+      "id": "R-2057",
+      "productId": "P-1029",
+      "score": 5,
+      "content": "颜色和质感都不错，家里人很喜欢。",
+      "createdAt": "2026-11-24T01:05:00"
+    },
+    {
+      "id": "R-2058",
+      "productId": "P-1029",
+      "score": 4,
+      "content": "第二次回购了，日常用着很顺手。",
+      "createdAt": "2026-11-29T01:05:00"
+    },
+    {
+      "id": "R-2059",
+      "productId": "P-1030",
+      "score": 4,
+      "content": "第二次回购了，日常用着很顺手。",
+      "createdAt": "2026-11-15T08:40:00"
+    },
+    {
+      "id": "R-2060",
+      "productId": "P-1030",
+      "score": 3,
+      "content": "做工不错，和描述一致，符合预期。",
+      "createdAt": "2026-11-20T08:40:00"
+    }
+  ]
+}

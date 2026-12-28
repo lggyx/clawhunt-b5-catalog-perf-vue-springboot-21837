@@ -1,0 +1,8 @@
+node_modules/
+target/
+dist/
+.vite/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
